@@ -19,4 +19,4 @@ It's using [GitHub Pages](https://pages.github.com/) which is built upon a CMS-l
 - [Guide to GitHub Pages](http://jmcglone.com/guides/github-pages/)
 - [Available Dependencies & Version](https://pages.github.com/versions/)
 - [Jekyll Docs](https://jekyllrb.com/docs/home/)
-
+- [Liquid Template Engine](https://github.com/Shopify/liquid/)
