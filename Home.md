@@ -15,8 +15,14 @@ Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild t
 
 ## Help
 
-**Resource links:**
+**GitHub Pages links:**
 - [Guide to GitHub Pages](http://jmcglone.com/guides/github-pages/)
 - [Available Dependencies & Version](https://pages.github.com/versions/)
+
+**GitHub Help links:**
+- [GitHub Pages Basics](https://help.github.com/categories/github-pages-basics/)
+- [Customizing GitHub Pages](https://help.github.com/categories/customizing-github-pages/)
+
+**Jekyll links:**
 - [Jekyll Docs](https://jekyllrb.com/docs/home/)
 - [Liquid Template Engine](https://github.com/Shopify/liquid/)
