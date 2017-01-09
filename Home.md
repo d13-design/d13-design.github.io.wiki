@@ -1,7 +1,6 @@
 ## How the site works
 
-It's using GitHub Pages which is built upon CMS-like static site generator called Jekyll.
-
+It's using [GitHub Pages](https://pages.github.com/) which is built upon a CMS-like static site generator called [Jekyll](https://jekyllrb.com/). This will take care of wrapping pages and blog posts with themes, layouts, basic SEO, OG tagging, etc... 
 
 
 ## Site themes and plugins
@@ -20,3 +19,4 @@ It's using GitHub Pages which is built upon CMS-like static site generator calle
 - [Guide to GitHub Pages](http://jmcglone.com/guides/github-pages/)
 - [Available Dependencies & Version](https://pages.github.com/versions/)
 - [Jekyll Docs](https://jekyllrb.com/docs/home/)
+
