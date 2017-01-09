@@ -28,5 +28,5 @@ Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild t
 - [Liquid Template Engine](https://github.com/Shopify/liquid/)
 
 **Jekyll-powered sites:**
--[From Jekyll website](http://jekyllrb.com/docs/sites/) 
--[From Jekyll wiki](https://github.com/jekyll/jekyll/wiki/Sites) 
+- [From Jekyll website](http://jekyllrb.com/docs/sites/) 
+- [From Jekyll wiki](https://github.com/jekyll/jekyll/wiki/Sites) 
