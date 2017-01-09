@@ -13,7 +13,7 @@ Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild t
 - [Sitemaps - https://github.com/jekyll/jekyll-sitemap](https://github.com/jekyll/jekyll-sitemap)
 
 
-## Help
+## Reference
 
 **GitHub Pages links:**
 - [Guide to GitHub Pages](http://jmcglone.com/guides/github-pages/)
@@ -26,3 +26,7 @@ Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild t
 **Jekyll links:**
 - [Jekyll Docs](https://jekyllrb.com/docs/home/)
 - [Liquid Template Engine](https://github.com/Shopify/liquid/)
+
+**Jekyll-powered sites:**
+-[From Jekyll website](http://jekyllrb.com/docs/sites/) 
+-[From Jekyll wiki](https://github.com/jekyll/jekyll/wiki/Sites) 
