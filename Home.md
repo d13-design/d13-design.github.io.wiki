@@ -1,6 +1,8 @@
 ## How the site works
 
-It's using [GitHub Pages](https://pages.github.com/) which is built upon a CMS-like static site generator called [Jekyll](https://jekyllrb.com/). This will take care of wrapping pages and blog posts with themes, layouts, basic SEO, OG tagging, etc... 
+It's using [GitHub Pages](https://pages.github.com/) which is built upon a CMS-like static site generator called [Jekyll](https://jekyllrb.com/). This will take care of wrapping pages and blog posts with themes, layouts, basic SEO, OG tagging, etc.
+
+Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild the pages in your site, from the content in your Markdown files.
 
 
 ## Site themes and plugins
