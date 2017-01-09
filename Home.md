@@ -24,7 +24,7 @@ Whenever you commit to the repository, GitHub Pages will run Jekyll to rebuild t
 - [Customizing GitHub Pages](https://help.github.com/categories/customizing-github-pages/)
 
 **Jekyll links:**
-- [Jekyll Docs](https://jekyllrb.com/docs/home/)
+- [Jekyll Documentation](https://jekyllrb.com/docs/home/)
 - [Liquid Template Engine](https://github.com/Shopify/liquid/)
 
 **Jekyll-powered sites:**
