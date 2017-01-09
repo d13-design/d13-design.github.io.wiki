@@ -1,6 +1,6 @@
 ## How the site works
 
-It's using GitHub Pages which is built upon static CMS-like site generator called Jekyll.
+It's using GitHub Pages which is built upon CMS-like static site generator called Jekyll.
 
 
 
